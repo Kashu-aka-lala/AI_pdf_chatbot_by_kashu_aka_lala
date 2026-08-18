@@ -19,6 +19,6 @@
       "format:check": "yarn run turbo:command format:check"
     },
     "devDependencies": {
-      "turbo": "latest"
+      "turbo": "^2.10.10"
     }
   }
