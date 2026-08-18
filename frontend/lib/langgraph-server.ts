@@ -33,5 +33,6 @@ export const createServerClient = () => {
   return clientInstance;
 };
 
-// Export all methods from the base class instance
-export const langGraphServerClient = createServerClient();
+// Lazy getter - only instantiates when actually used at runtime
+export const getServerClient = () => createServerClient();
+

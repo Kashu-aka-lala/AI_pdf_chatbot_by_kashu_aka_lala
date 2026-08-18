@@ -10,7 +10,7 @@ import { Paperclip, ArrowUp, Loader2 } from 'lucide-react';
 import { ExamplePrompts } from '@/components/example-prompts';
 import { ChatMessage } from '@/components/chat-message';
 import { FilePreview } from '@/components/file-preview';
-import { client } from '@/lib/langgraph-client';
+import { getClient } from '@/lib/langgraph-client';
 import {
   AgentState,
   documentType,
@@ -44,7 +44,7 @@ export default function Home() {
       if (threadId) return;
 
       try {
-        const thread = await client.createThread();
+        const thread = await getClient().createThread();
 
         setThreadId(thread.thread_id);
       } catch (error) {

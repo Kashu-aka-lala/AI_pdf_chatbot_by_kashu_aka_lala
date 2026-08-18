@@ -25,4 +25,6 @@ export const createClient = () => {
   return clientInstance;
 };
 
-export const client = createClient();
+// Lazy getter - only instantiates when actually used at runtime
+export const getClient = () => createClient();
+
